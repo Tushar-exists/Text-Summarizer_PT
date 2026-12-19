@@ -1,129 +1,39 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/hero-dark.svg">
+    <img src="assets/readme/hero-light.svg" alt="Text Summarizer: long text in, one sentence out" width="100%">
+  </picture>
+</p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-16181d?style=flat-square" alt="Python">
+  <img src="https://img.shields.io/badge/Transformers-16181d?style=flat-square" alt="Transformers">
+  <img src="https://img.shields.io/badge/Gradio-16181d?style=flat-square" alt="Gradio">
+</p>
 
+<p align="center">Paste an article, get the gist. Runs on your own machine.</p>
 
-  
-  
-  
-  
+> **In:** Donald John Trump (born June 14, 1946) is an American politician, media personality, and businessman who is the 47th president of the United States…
+>
+> **Out:** Donald Trump is the 47th president of the United States, previously serving as the 45th president from 2017 to 2021.
 
+<details>
+<summary><b>Run it locally</b></summary>
 
-📝 Text Summarizer
+<br>
 
-  Summarize long texts instantly using AI.
-  Minimal UI. Lightning fast. Open source.
-
-
-## 🚀 Overview
-
-Text Summarizer is a modern web app that turns long articles, reports, or documents into crisp, meaningful summaries—instantly.  
-Paste any text, click, and get the gist. No coding required.
-
-- ⚡ **Fast, high-quality summaries**
-- 🤖 **Powered by Hugging Face Transformers**
-- 🌈 **Minimal, distraction-free UI**
-- 📝 **Perfect for students, professionals, and anyone who reads a lot**
-
-## 🖥️ Demo
-
-
-
-## 📦 Installation
-
-**1. Clone this repository**
-```bash
-git clone https://github.com/yourusername/your-repo-name.git
-cd your-repo-name
-```
-
-**2. (Optional) Create a virtual environment**
-```bash
-python -m venv .venv
-# Windows:
-.venv\Scripts\activate
-# Mac/Linux:
-source .venv/bin/activate
-```
-
-**3. Install dependencies**
-```bash
-pip install -r requirements.txt
-```
-_or, manually:_
-```bash
-pip install torch gradio transformers
-```
-
-## ▶️ Usage
+`model_path` in `textsummary.py` points at a folder on my machine. Set it to `sshleifer/distilbart-xsum-12-6` first, and the model downloads itself.
 
 ```bash
+git clone https://github.com/Tushar-exists/Text-Summarizer_PT.git
+cd Text-Summarizer_PT
+pip install torch tensorboard -r installation/requirements.txt
+cd text-summarization
 python textsummary.py
 ```
-- The Gradio web interface will open in your browser.
-- Paste or type any text and click **Submit** to see the summary.
 
-## 📝 Example
+</details>
 
-**Input:**
-```text
-Donald John Trump (born June 14, 1946) is an American politician, media personality, and businessman who is the 47th president of the United States...
-```
+---
 
-**Output:**
-```text
-Donald Trump is the 47th president of the United States, previously serving as the 45th president from 2017 to 2021.
-```
-
-## 🗂️ Project Structure
-
-```text
-.
-├── textsummary.py           # Main application script
-├── requirements.txt         # Python dependencies
-├── README.md                # Project documentation
-└── Models/                  # (Optional) Local model files
-```
-
-## ✨ Features
-
-- **Abstractive Summarization:**  
-  Uses `sshleifer/distilbart-xsum-12-6` for human-like summaries.
-- **Instant Results:**  
-  No waiting, no nonsense.
-- **Minimal UI:**  
-  Clean, responsive, and mobile-friendly.
-- **Plug & Play:**  
-  Just run and use.
-
-## ⚙️ Customization
-
-- **Change the model:**  
-  Edit `model_path` in `textsummary.py` to use any Hugging Face summarization model.
-- **Tweak the UI:**  
-  Change Gradio interface labels and layout as you like.
-
-## ❓ Troubleshooting
-
-- **Missing model files?**  
-  Make sure your model directory contains `pytorch_model.bin` or `model.safetensors` and other required files.
-- **Gradio not installed?**  
-  Run:
-  ```bash
-  pip install gradio
-  ```
-- **CUDA/CPU issues?**  
-  Check your PyTorch installation and hardware compatibility.
-
-## 🤝 Credits
-
-- [Hugging Face Transformers](https://huggingface.co/transformers/)
-- [Gradio](https://gradio.app/)
-- [PyTorch](https://pytorch.org/)
-
-## 📄 License
-
-MIT License
-
-
-  ✨ Fork it. Star it. Use it. Summarize smarter! ✨
-
-
+<p align="center"><sub>Built by <a href="https://github.com/Tushar-exists">Tushar Kumar Bhushan</a> · MIT licence</sub></p>
