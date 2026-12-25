@@ -22,14 +22,14 @@
 
 <br>
 
-`model_path` in `textsummary.py` points at a folder on my machine. Set it to `sshleifer/distilbart-xsum-12-6` first, and the model downloads itself.
+The first run downloads the model, so it takes a while.
 
 ```bash
 git clone https://github.com/Tushar-exists/Text-Summarizer_PT.git
 cd Text-Summarizer_PT
-pip install torch tensorboard -r installation/requirements.txt
-cd text-summarization
-python textsummary.py
+python -m venv .venv && source .venv/bin/activate     # Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+python app.py     # http://127.0.0.1:7860
 ```
 
 </details>
