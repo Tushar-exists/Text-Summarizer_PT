@@ -2,7 +2,7 @@ from functools import cache
 
 import gradio as gr
 
-MODEL = "sshleifer/distilbart-xsum-12-6"
+MODEL = "Falconsai/text_summarization"
 
 
 @cache
